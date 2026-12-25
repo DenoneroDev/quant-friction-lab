@@ -1,0 +1,21 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.DS_Store
+*.egg-info/
+
+# Local market data, computed reports, SQLite state, logs, and holdout audit vaults
+data/raw/
+data/processed/
+data/reports/
+data/paper/*.db*
+data/paper/*.log
+data/audit/
+data/v2/raw/
+data/v2/processed/
+data/v2/reports/
+data/v2/paper/
+data/v2/audit/
